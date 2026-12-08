@@ -8,12 +8,14 @@
 
 # CodexCage
 
+CodexCage/.env
+
 CodexCage/vendor/codex
 CodexCage/vendor/codex-code-mode-host
 CodexCage/vendor/*.tar.gz
 
-CodexCage/workspace/*
-!CodexCage/workspace/README.md
-!CodexCage/workspace/.codex/
-CodexCage/workspace/.codex/*
-!CodexCage/workspace/.codex/README.md
+CodexCage/local_workspace/*
+!CodexCage/local_workspace/README.md
+!CodexCage/local_workspace/.codex/
+CodexCage/local_workspace/.codex/*
+!CodexCage/local_workspace/.codex/README.md

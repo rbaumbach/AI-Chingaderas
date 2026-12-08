@@ -1,4 +1,4 @@
-# CodexCage Workspace
+# CodexCage Local Workspace
 
 This directory is the only host directory mounted into the CodexCage container.
 
